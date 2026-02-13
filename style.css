@@ -1,0 +1,57 @@
+
+.minui{
+  width: 50%;
+padding: 30px;
+background-color: white;
+border-radius: 10px;
+margin: 0 auto;
+}
+body{
+    background-color: whitesmoke;
+}
+.color{
+    padding: 10px;
+}
+.section{
+    width: 1030px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.card{
+      width: 1030px;
+    background-color: white;
+    padding: 50px;
+    margin: 0 auto;
+    border-radius: 10px;
+   height: 150px;
+}
+.line{
+    padding: 10px;
+}
+.view{
+    padding: 10px;
+    border: 2px solid black;
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+}
+.basic{
+    width: 300px;
+    background-color: white;
+padding: 20px;
+display: inline-block;
+}
+.choose{
+    border: 2px solid black;
+}
+.pro{
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    display: inline-block;
+}
+
+
+ 
+
+  
